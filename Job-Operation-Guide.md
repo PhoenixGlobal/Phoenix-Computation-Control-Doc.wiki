@@ -1,6 +1,6 @@
 ## Workflow for creating a new job
 ***
-### 1. [Go to Phoenix Layer2 Control Panel]
+### 1. [Go to Phoenix Layer2 Control Panel](https://computation.phoenix.global/)
 
 ### 2. Click on 0 Jobs
 ![Step 2 screenshot](https://images.tango.us/workflows/d1ee17c7-cf59-4394-9bd7-b02e5827b5fe/steps/df9f22ea-4ebe-41dd-b828-46b2597c3dbc/f76b0a9a-c76e-4357-a83f-915f2d726f30.png?crop=focalpoint&fit=crop&fp-x=0.5000&fp-y=0.5000&fp-z=1.0000&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=1920%3A944)
@@ -31,7 +31,7 @@
 
 ## Workflow for filling data
 ***
-### 1. Go to Phoenix Layer2 Control Panel
+### 1. [Go to Phoenix Layer2 Control Panel](https://computation.phoenix.global/)
 
 ### 2. Click on the notification button
 ![Step 2 screenshot](https://images.tango.us/workflows/8e0ed27e-5792-4cca-b7fe-08efd5203d05/steps/bc10a58d-6ce0-4dbc-b0fb-0101f1bea1ee/0e318e33-fa49-430f-b808-b3623ec4dad7.png?crop=focalpoint&fit=crop&fp-x=0.7181&fp-y=0.2532&fp-z=1.9718&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=2880%3A1410)
