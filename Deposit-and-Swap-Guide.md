@@ -35,7 +35,7 @@ The steps below shows you **how to deposit PHB and swap it to CCD**.
 ![Step 8 Click on Confirm](./images/Deposit-and-Swap-Guide/deposit/8_confirm-deposit.png)
 
 ### 9. Finished
-Now you have deposit some PHB into your account.
+Now you have deposit some PHB to your account.
 
 ## Swap
 Let's swap the PHB into CCD.
@@ -43,5 +43,8 @@ Let's swap the PHB into CCD.
 ### 1. Click on "PHB Swap"
 ![Step 1 Click Swap](./images/Deposit-and-Swap-Guide/swap/1_click-phbswap.png)
 
-### 1. Click on "Swap"
+### 2. Click on "Swap"
 ![Step 2 Click another Swap](./images/Deposit-and-Swap-Guide/swap/2_clickswap.png)
+
+### 3. Finished
+Now you have some CCD in your account.
