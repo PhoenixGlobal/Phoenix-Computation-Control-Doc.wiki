@@ -1,0 +1,35 @@
+# Deposit and Swap
+The steps below shows you **how to deposit PHB and swap it to CCD**
+
+### Prerequisites
++ You should have a crypto wallet(like Metamask, Binance Wallet or Trust Wallet) installed on Chrome
++ You should have a crypto wallet account
++ You should have a Phoenix Computation Controller account and login
+
+### 1. Go to [Phoenix Layer2 Computation]()
+
+### 2. Click on "Connect Wallet"
+![Step 1 Connect Wallet](./images/Deposit-and-Swap-Guide/1_connect-wallet.png)
+
+### 2. Select your wallet to connect
+![Step 2 Select Wallet](./images/Deposit-and-Swap-Guide/2_select-wallet.png)
+
+### 3. Select your account and click "next"
+![Step 3 Select Account](./images/Deposit-and-Swap-Guide/3_select-account.png)
+
+### 4. Click on "PHB Deposit"
+![Step 4 Click Deposit](./images/Deposit-and-Swap-Guide/4_click-deposit.png)
+
+### 5. Click on "Approve"
+![Step 5 Click Approve](./images/Deposit-and-Swap-Guide/5_approve.png)
+
+### 6. Click on "Confirm"
+![Step 6 Click Confirm](./images/Deposit-and-Swap-Guide/6_confirm-approve.png)
+
+### 7. Input amount and Click "Deposit"
+![Step 7 input and click](./images/Deposit-and-Swap-Guide/7_input-amount-and-deposit.png)
+
+### 8. Click on "Confirm"
+![Step 8 Click on Confirm](./images/Deposit-and-Swap-Guide/8_confirm-deposit.png)
+
+### 9. Finished
