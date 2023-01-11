@@ -1,7 +1,6 @@
-# [Workflow with create a new job](https://app.tango.us/app/workflow/d1ee17c7-cf59-4394-9bd7-b02e5827b5fe?utm_source=markdown&utm_medium=markdown&utm_campaign=workflow%20export%20links)
-
-### 1. [Go to Phoenix Layer2 Control Panel](http://39.104.61.131:3688/dashboard)
-
+## Workflow for creating a new job
+***
+### 1. [Go to Phoenix Layer2 Control Panel]
 
 ### 2. Click on 0 Jobs
 ![Step 2 screenshot](https://images.tango.us/workflows/d1ee17c7-cf59-4394-9bd7-b02e5827b5fe/steps/df9f22ea-4ebe-41dd-b828-46b2597c3dbc/f76b0a9a-c76e-4357-a83f-915f2d726f30.png?crop=focalpoint&fit=crop&fp-x=0.5000&fp-y=0.5000&fp-z=1.0000&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=1920%3A944)
@@ -30,5 +29,22 @@
 ### 8. Click on Submit
 ![Step 8 screenshot](https://images.tango.us/workflows/d1ee17c7-cf59-4394-9bd7-b02e5827b5fe/steps/fe83a628-74d8-43c6-a1a4-401efbf41dba/937776d2-7687-47e4-b24b-ef4488a952d2.png?crop=focalpoint&fit=crop&fp-x=0.5000&fp-y=0.5000&fp-z=1.0000&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=1920%3A944)
 
-
+## Workflow for filling data
 ***
+### 1. Go to Phoenix Layer2 Control Panel
+
+### 2. Click on the notification button
+![Step 2 screenshot](https://images.tango.us/workflows/8e0ed27e-5792-4cca-b7fe-08efd5203d05/steps/bc10a58d-6ce0-4dbc-b0fb-0101f1bea1ee/0e318e33-fa49-430f-b808-b3623ec4dad7.png?crop=focalpoint&fit=crop&fp-x=0.7181&fp-y=0.2532&fp-z=1.9718&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=2880%3A1410)
+
+
+### 3. Click on Supplement
+![Step 3 screenshot](https://images.tango.us/workflows/8e0ed27e-5792-4cca-b7fe-08efd5203d05/steps/4cdc77dc-e4d1-436d-a5f5-ecb89325a414/b674db9e-55ec-4991-b768-42bb271a81ee.png?crop=focalpoint&fit=crop&fp-x=0.5000&fp-y=0.5000&fp-z=1.0000&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=2586%3A418)
+
+
+### 4. Type "198" as input
+![Step 4 screenshot](https://images.tango.us/workflows/8e0ed27e-5792-4cca-b7fe-08efd5203d05/steps/9ee8dd41-67d1-4450-b370-de6c0b48b738/fa801053-cbfe-454b-ab1f-f30ca1e18775.png?crop=focalpoint&fit=crop&fp-x=0.2694&fp-y=0.6057&fp-z=2.1493&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=2880%3A1410)
+
+
+### 5. Click on Submit
+![Step 5 screenshot](https://images.tango.us/workflows/8e0ed27e-5792-4cca-b7fe-08efd5203d05/steps/14bb0645-33cc-4b18-884c-42a0d35d4443/2f219f23-3e8f-4f60-b5d7-1cbe6d096675.png?crop=focalpoint&fit=crop&fp-x=0.4972&fp-y=0.7645&fp-z=2.1429&w=1200&mark-w=0.2&mark-pad=0&mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&ar=2880%3A1410)
+
