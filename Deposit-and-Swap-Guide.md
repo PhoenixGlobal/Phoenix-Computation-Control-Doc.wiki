@@ -13,7 +13,7 @@ The steps below shows you **how to deposit PHB and swap it to CCD**.
 ### 2. Click on "Connect Wallet"
 ![Step 1 Connect Wallet](./images/Deposit-and-Swap-Guide/deposit/1_connect-wallet.png)
 
-### 2. Select your wallet to connect
+### 2. Select your wallet to connect. The wallet needs to be connected to the bsc mainnet.
 ![Step 2 Select Wallet](./images/Deposit-and-Swap-Guide/deposit/2_select-wallet.png)
 
 ### 3. Select your account and click "next"
