@@ -6,4 +6,4 @@ Welcome to the Phoenix-Computation-Controller-Doc wiki!
 
 ### [Job-Operation-Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Job-Operation-Guide)
 
-### [Machine-Learning-Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Machine-Learning-Guide)
+### [Machine-Learning-Job-Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Machine-Learning-Job-Guide)
