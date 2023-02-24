@@ -1,4 +1,4 @@
-# [Workflow for creating a machine learning]
+# [Workflow for creating a machine learning job]
 ***
 ### 1. [Go to Phoenix Layer2 Computation](https://computation.phoenix.global/)
 
