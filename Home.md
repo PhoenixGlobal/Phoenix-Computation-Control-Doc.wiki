@@ -5,3 +5,5 @@ Welcome to the Phoenix-Computation-Controller-Doc wiki!
 ### [Deposit-and-Swap-Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Deposit-and-Swap-Guide)
 
 ### [Job-Operation-Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Job-Operation-Guide)
+
+### [Machine-Learning-Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Machine-Learning-Guide)
