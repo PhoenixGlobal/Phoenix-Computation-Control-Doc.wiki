@@ -19,6 +19,10 @@ Choose decision tree, logistic regression or svm as computation type
 
 ### 6. Click on ‘Upload a Document’
 Upload feature data, target data and testing data(optional) separately. The file must be in .csv format and can only contain regular characters such as letters, numbers, and underlines. The feature data and testing data should have the same number of columns.
+
+The sample data is as follows:  
+[feature data](./files/breast-cancer-wisconsin_training_feature_dataset.csv), [target data](./files/breast-cancer-wisconsin_training_target_dataset.csv), [testing data](./files/breast-cancer-wisconsin_testing_dataset.csv).
+
 ![Step 4 screenshot](https://images.tango.us/workflows/765034dd-39e9-4257-bcaa-9f7ed4c9617d/steps/0d851990-d771-43b8-8053-265f8f17cf6a/3dce3eb6-dcda-4044-8ef6-4f5ad6971511.png?crop=focalpoint&fit=crop&fp-x=0.5000&fp-y=0.5000&w=1200&blend-align=bottom&blend-mode=normal&blend-x=800&blend64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n)
 
 
