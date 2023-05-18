@@ -8,28 +8,28 @@
 ### 3. Input job name
 ![Step 2 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/75c8c676-07a2-43ab-b6c3-d648e3856c4c/8fc533cf-1359-4fa2-988a-1d65596bcf23.png)
 
-### 3. Choose a computation type
+### 4. Choose a computation type
 There are three matrix calculation types, matrix addition, matrix multiplication and matrix combination computation. Here we take matrix combination computation as an example
 
 ![Step 3 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/f271bf3e-2a42-4ca8-858e-acf28b6bb1d4/a0cb86d9-25f4-40d1-ac20-0ee8c71cfd24.png)
 
 
-### 4. Input three different parties
+### 5. Input three different parties
 ![Step 4 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/b0a7d25c-cdc6-41a0-b551-53f02df28589/868e5d08-5e5d-411a-b72d-3f0a41f51199.png)
 
 
-### 5. Input an expression for matrix combination
+### 6. Input an expression for matrix combination
 _P0_, _P1_, _P2_ represent the matrix input by the three participants. The expression must be composed of _P0_, _P1_, _P2_, parentheses and operators, and cannot contain other letters or numbers
 
 ![Step 5 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/d479d747-bb9c-4f1e-9e33-23e8729cc66d/a5474d10-9266-4b7b-9f64-68261c15b77f.png)
 
 
-### 6. Input a matrix
+### 7. Input a matrix
 The input matrix must be legal, and the matrix dimensions must conform to the requirements of the expression
 ![Step 6 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/bbc0302c-b75e-475c-a9c7-839ef87a2a48/9f2b60f4-94ba-4b97-8312-e9f315db632b.png)
 
 
-### 7. Click on Submit
+### 8. Click on Submit
 ![Step 7 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/540985b3-f570-4a69-b5e2-29e090122ab9/17c8b3ee-7fd2-4997-b80e-f3fa9a62bdd1.png)
 
 ## Workflow for filling data
