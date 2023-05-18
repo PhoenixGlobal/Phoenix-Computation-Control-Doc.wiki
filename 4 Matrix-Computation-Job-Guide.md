@@ -15,7 +15,7 @@ There are three matrix calculation types, matrix addition, matrix multiplication
 
 
 ### 4. Input three different parties
-![Step 4 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/b0a7d25c-cdc6-41a0-b551-53f02df28589/30676c2a-e112-4e48-8cb6-def9ba3dddff.png?crop=focalpoint&fit=crop&fp-x=0.5000&fp-y=0.5000&w=1200&border=2%2CF4F2F7&border-radius=8%2C8%2C8%2C8&border-radius-inner=8%2C8%2C8%2C8&blend-align=bottom&blend-mode=normal&blend-x=0&blend-w=1200&blend64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmstdjIucG5n&mark-x=214&mark-y=320&m64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL2JsYW5rLnBuZz9tYXNrPWNvcm5lcnMmYm9yZGVyPTglMkNGRjc0NDImdz05NzcmaD02NiZmaXQ9Y3JvcCZjb3JuZXItcmFkaXVzPTEw)
+![Step 4 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/b0a7d25c-cdc6-41a0-b551-53f02df28589/868e5d08-5e5d-411a-b72d-3f0a41f51199.png)
 
 
 ### 5. Input an expression for matrix combination
