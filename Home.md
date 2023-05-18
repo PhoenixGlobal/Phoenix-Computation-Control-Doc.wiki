@@ -1,11 +1,11 @@
-Welcome to the Phoenix-Computation-Controller-Doc wiki!
+Welcome to the Phoenix Computation wiki!
 
-### [Alchemy Pay Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Alchemy-Pay-Guide)
+### [Alchemy Pay Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/1-Alchemy-Pay-Guide)
 
-### [Deposit and Swap Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Deposit-and-Swap-Guide)
+### [Deposit and Swap Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/2-Deposit-and-Swap-Guide)
 
-### [Job Operation Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Job-Operation-Guide)
+### [Job Operation Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/3-Job-Operation-Guide)
 
-### [Matrix Computation Job Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Matrix-Computation-Job-Guide)
+### [Matrix Computation Job Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/4-Matrix-Computation-Job-Guide)
 
-### [Machine Learning Job Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/Machine-Learning-Job-Guide)
+### [Machine Learning Job Guide](https://github.com/PhoenixGlobal/Phoenix-Computation-Controller-Doc/wiki/5-Machine-Learning-Job-Guide)
