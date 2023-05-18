@@ -19,7 +19,7 @@ There are three matrix calculation types, matrix addition, matrix multiplication
 
 
 ### 6. Input an expression for matrix combination
-_P0_, _P1_, _P2_ represent the matrix input by the three participants. The expression must be composed of _P0_, _P1_, _P2_, parentheses and operators, and cannot contain other letters or numbers
+_P0_, _P1_, _P2_ represent the matrix input by party 1, party 2, party 3 respectively. In this example, _P0_, _P1_, and _P2_ represent the matrix input by 111@gmail.com, 222@gmail.com, and 333@gmail.com respectively. The expression must be composed of _P0_, _P1_, _P2_, parentheses and operators, and cannot contain other letters or numbers
 
 ![Step 5 screenshot](https://images.tango.us/workflows/3787e08d-acd5-4684-88af-41b92d6a5049/steps/d479d747-bb9c-4f1e-9e33-23e8729cc66d/a5474d10-9266-4b7b-9f64-68261c15b77f.png)
 
